@@ -1,0 +1,3 @@
+Fastest Phone Normalizer
+
+The program reads a list of messy international phone numbers, one per line, and writes one line for each: the number in E.164 form, or INVALID.
